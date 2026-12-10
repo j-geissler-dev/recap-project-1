@@ -7,9 +7,8 @@
     url("../assets/Rinden-Ride.webp"); /* linear-gradient für transparentes Farb-Overlay nötig (min 2 Farben/Farbverlauf), RGB-Werte, 0.7 gibt Deckkraft in % (0 bis 1) */
   background-size: cover; /* Füllt Karte proportional aus */
   background-position: center;
-  border: 1px solid var(--color-border);
   border-radius: 16px;
-  padding: 36px 24px 20px; /* Innenabstand: oben, link+rechts, unten */
+  padding: 30px 24px 20px; /* Innenabstand: oben, link+rechts, unten */
   display: flex; /* Flexbox */
   flex-direction: column;
   align-items: center;
@@ -32,7 +31,7 @@
 }
 
 .card__tag {
-  display: inline-flex;
+  display: inline-flex; /* setzt <li> und <img> nebeneinander + nur so breit wie Inhalt */
   align-items: center;
   gap: 5px;
   background: none;
@@ -53,6 +52,7 @@
   cursor: pointer; /* beim Überfahren mit der Maus - zeigt Klick-Hand */
 }
 
+/* nur card__bookmark-icon würde alle Bookmarks färben. */ /* !!! nicht sicher, wieso beide Selektoren !!! */
 .card__bookmark--active .card__bookmark-icon {
   transform: scale(1.08); /* vergrößert das aktive Lesezeichen */
   filter: invert(66%) sepia(85%) saturate(473%) hue-rotate(4deg) brightness(70%)
