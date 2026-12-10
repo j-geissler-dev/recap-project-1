@@ -35,9 +35,7 @@
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  /* Weniger durchsichtig als die Karte */
-  background-color: rgba(232, 240, 234, 0.6);
-  border-radius: 4px;
+  background: none;
   font-size: 0.85rem; /* Schriftgröße 85% von Basisschriftgröße */
 }
 
@@ -56,8 +54,12 @@
 }
 
 .card__bookmark--active .card__bookmark-icon {
-  transform: scale(1.15); /* vergrößert das aktive Lesezeichen */
+  transform: scale(1.08); /* vergrößert das aktive Lesezeichen */
   filter: invert(66%) sepia(85%) saturate(473%) hue-rotate(4deg) brightness(70%)
     contrast(92%); /* Färbt ein schwarzes <img>-SVG per Filter in andere Farbe um */
   /* keinen Plan wieso filter: */
+}
+
+.card__bookmark:hover {
+  transform: scale(1.08);
 }
