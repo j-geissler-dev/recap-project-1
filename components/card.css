@@ -50,7 +50,7 @@
   position: absolute; /* ausgerichtet am card Element */
   top: 5px; /* 5px von oben der .card */
   right: 5px; /* 5px von rechts der .card */
-  background: white;
+  background: none;
   border: none;
   cursor: pointer; /* beim Überfahren mit der Maus - zeigt Klick-Hand */
 }
