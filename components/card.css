@@ -30,3 +30,14 @@
   font-size: 1.1rem;
   font-weight: 600;
 }
+
+.card__tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.card__tag-icon {
+  height: 1em;
+  width: auto;
+}
