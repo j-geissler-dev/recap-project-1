@@ -1,3 +1,5 @@
+/* CSS-Reset: Sollte immer ganz oben in der global.css stehen.
+   warum? noch klären! */
 *,
 *::before,
 *::after {
@@ -6,22 +8,22 @@
   padding: 0;
 }
 
-/* 2. Zentrale Farb-Variablen */
+/* CSS-Variablen:  Variablen für alle CSS-Dateien können über var(--name) genutzt werden. */
 :root {
   --color-primary: #2e5a36;
-  --color-background: #e8f0ea;
-  --color-border: #cfe0d4;
+  --color-background: #18241c;
+  --color-border: #3a4f40;
   --color-text: black;
 }
 
-/* 3. Basis-Styling für die gesamte App */
+/* 3. Basis-Styling für den gesamten Body. Vererbt sich auf die gesamte Website. */
 body {
   font-family: -apple-system, "Segoe UI", sans-serif;
   background-color: var(--color-background);
   color: var(--color-text);
 }
 
-/* 4. Hauptbereich (für alle Seiten) */
+/* 4. Hauptbereich / Main (für alle Seiten) */
 .main {
   max-width: 600px;
   margin: 0 auto;
@@ -31,4 +33,21 @@ body {
   gap: 24px;
   align-items: center;
   text-align: center;
+}
+
+/* Fixiertes Hintergrundbild */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1; /* Legt das Bild hinter alle Karten */
+  background-image:
+    linear-gradient(rgba(20, 28, 22, 0.7), rgba(20, 28, 22, 0.7)),
+    url("./assets/bg-picture.jpg");
+  background-color: #18241c; /* Fallback-Farbe */
+  background-size: cover;
+  background-position: center;
 }

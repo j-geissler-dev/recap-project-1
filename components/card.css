@@ -1,5 +1,5 @@
 .card {
-  position: relative; /* Ankerpunkt für das schwebende Bookmark-Icon */
+  position: relative; /* Ankerpunkt für das  Bookmark-Icon */
   width: 100%;
   background-color: #ffffff;
   background-image:
@@ -29,4 +29,28 @@
 .card__question {
   font-size: 1.1rem;
   font-weight: 600;
+}
+
+.card__tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  /* Weniger durchsichtig als die Karte */
+  background-color: rgba(232, 240, 234, 0.6);
+  border-radius: 4px;
+  font-size: 0.85rem;
+}
+
+.card__tag-icon {
+  height: 1em;
+  width: auto;
+}
+
+.card__bookmark {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background: white;
+  border: none;
+  cursor: pointer;
 }
