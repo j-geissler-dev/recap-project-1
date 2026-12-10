@@ -1,0 +1,32 @@
+.card {
+  position: relative; /* Ankerpunkt für das schwebende Bookmark-Icon */
+  width: 100%;
+  background-color: #ffffff;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.7)),
+    url("../assets/Rinden-Ride.webp");
+  background-size: cover;
+  background-position: center;
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  padding: 36px 24px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.card__options {
+  list-style: none;
+  padding: 0;
+}
+
+.card__tag-list {
+  list-style: none;
+  padding: 0;
+}
+
+.card__question {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
