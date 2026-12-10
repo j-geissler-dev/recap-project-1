@@ -16,7 +16,7 @@
 
 /* 3. Basis-Styling für die gesamte App */
 body {
-  font-family: -apple-system, sans-serif;
+  font-family: -apple-system, "Segoe UI", sans-serif;
   background-color: var(--color-background);
   color: var(--color-text);
 }
