@@ -1,19 +1,17 @@
 .footer {
   position: fixed;
-  bottom: 0;
-  left: 0;
+  bottom: 0; /* ganz unten im Viewport */
+  left: 0; /* ganz links am Rand */
   width: 100%;
   background-color: #ffffff;
   background-image:
     linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.7)),
-    url("../assets/navigation-background.jpg");
-  background-size: cover;
+    url("../assets/navigation-background.jpg"); /* linear-gradient für transparentes Farb-Overlay nötig (min 2 Farben/Farbverlauf), RGB-Werte, 0.7 gibt Deckkraft in % (0 bis 1) */
+  background-size: cover; /* füllt den Footer komplett mit dem Bild */
   background-position: center;
-  border: 1px solid var(--color-border);
-
-  padding: 12px 12px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 18px;
+  padding: 12px;
+  display: flex; /* Flexbox */
+  justify-content: center; /* zentriert .navbar horizontal */
+  align-items: center; /* zentriert .navbar vertikal im Footer */
+  gap: 18px; /* Abstand zwischen den Elementen */
 }

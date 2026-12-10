@@ -1,34 +1,34 @@
 .card {
-  position: relative; /* Ankerpunkt für das  Bookmark-Icon */
+  position: relative; /* Ankerpunkt/Bezugspunkt für das  Bookmark-Icon */
   width: 100%;
-  background-color: #ffffff;
+  background-color: #ffffff; /* Fallback color */
   background-image:
     linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.7)),
-    url("../assets/Rinden-Ride.webp");
-  background-size: cover;
+    url("../assets/Rinden-Ride.webp"); /* linear-gradient für transparentes Farb-Overlay nötig (min 2 Farben/Farbverlauf), RGB-Werte, 0.7 gibt Deckkraft in % (0 bis 1) */
+  background-size: cover; /* Füllt Karte proportional aus */
   background-position: center;
   border: 1px solid var(--color-border);
   border-radius: 16px;
-  padding: 36px 24px 20px;
-  display: flex;
+  padding: 36px 24px 20px; /* Innenabstand: oben, link+rechts, unten */
+  display: flex; /* Flexbox */
   flex-direction: column;
   align-items: center;
   gap: 18px;
 }
 
 .card__options {
-  list-style: none;
-  padding: 0;
+  list-style: none; /* Entfernt runden Bullets */
+  padding: 0; /* Entfernt standardmäßigen linken Einzug. ??? Wegen Bullets??? */
 }
 
 .card__tag-list {
-  list-style: none;
-  padding: 0;
+  list-style: none; /* Entfernt runden Bullets */
+  padding: 0; /* Entfernt standardmäßigen linken Einzug. ??? Wegen Bullets??? */
 }
 
 .card__question {
-  font-size: 1.1rem;
-  font-weight: 600;
+  font-size: 1.1rem; /* Schriftgröße angepasst, 1.1-fache von Basisschriftgröße */
+  font-weight: 600; /* Schriftstärke */
 }
 
 .card__tag {
@@ -38,19 +38,19 @@
   /* Weniger durchsichtig als die Karte */
   background-color: rgba(232, 240, 234, 0.6);
   border-radius: 4px;
-  font-size: 0.85rem;
+  font-size: 0.85rem; /* Schriftgröße 85% von Basisschriftgröße */
 }
 
 .card__tag-icon {
-  height: 1em;
-  width: auto;
+  height: 1em; /* Icon Höhe gleich aktuelle Schriftgröße des Tags */
+  width: auto; /* Behält Seitenverhältnis des Icons bei */
 }
 
 .card__bookmark {
-  position: absolute;
-  top: 5px;
-  right: 5px;
+  position: absolute; /* ausgerichtet am card Element */
+  top: 5px; /* 5px von oben der .card */
+  right: 5px; /* 5px von rechts der .card */
   background: white;
   border: none;
-  cursor: pointer;
+  cursor: pointer; /* beim Überfahren mit der Maus - zeigt Klick-Hand */
 }

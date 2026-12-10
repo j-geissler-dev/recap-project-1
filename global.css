@@ -26,28 +26,30 @@ body {
 /* 4. Hauptbereich / Main (für alle Seiten) */
 .main {
   max-width: 600px;
-  margin: 0 auto;
-  padding: 24px 16px 100px; /* Unten 100px Platz für die fixierte Navbar */
-  display: flex;
+  margin: 0 auto; /* Außenabstand um ein Element */
+  padding: 24px 16px 75px; /* Innenabstand im Element von Rahmen zum Inhalt. - Unten 75px Platz für die fixierte Navbar */
+  display: flex; /* aktiviert Flex-Container */
   flex-direction: column;
   gap: 24px;
-  align-items: center;
-  text-align: center;
+  align-items: center; /* Ausrichtung der Kinder, je nach flex-direction. */
+  text-align: center; /* Ausrichtung des Text */
 }
 
 /* Fixiertes Hintergrundbild */
 body::before {
-  content: "";
-  position: fixed;
+  /* ???Erzeugt eine virtuelle Ebene für das Hintergrundbild. Wegen Scroll-Bugs auf dem Smartphone nötig??? */
+  content: ""; /* Pflichtangabe, damit das Pseudo-Element überhaupt erzeugt wird */
+  position: fixed; /* Fixiert das Bild im Viewport, dass es beim scrollen stehen bleibt */
   top: 0;
   left: 0;
   width: 100%;
   height: 100%;
-  z-index: -1; /* Legt das Bild hinter alle Karten */
+  z-index: -1; /* Legt das Bild hinter alle Cards */
   background-image:
     linear-gradient(rgba(20, 28, 22, 0.7), rgba(20, 28, 22, 0.7)),
+    /* linear-gradient für transparentes Farb-Overlay nötig (min. 2 Farben/Farbverlauf), RGB-Werte, 0.7 gibt Deckkraft in % (0 bis 1) */
     url("./assets/bg-picture.jpg");
-  background-color: #18241c; /* Fallback-Farbe */
+  background-color: #18241c; /* Fallback-Farbe, wenn Bild nicht lädt*/
   background-size: cover;
   background-position: center;
 }

@@ -1,3 +1,4 @@
+/* Läd/importiert externe CSS-Files */
 @import "./global.css";
 @import "./components/button.css";
 @import "./components/card.css";
