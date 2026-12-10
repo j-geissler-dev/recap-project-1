@@ -21,7 +21,8 @@
   transform: scale(1.2); /* Vergrößert die aktiven Icons */
   filter: invert(27%) sepia(24%) saturate(965%) hue-rotate(81deg)
     brightness(93%) contrast(90%);
-  /* Färbt die Icons per CSS-Filter in dein Waldgrün (--color-primary) um ??? keine Ahnung wie genau ??? */
+  /* Färbt die Icons per CSS-Filter in mein Waldgrün (--color-primary) um ??? keine Ahnung wie genau ??? */
+  /* keinen Plan wieso filter: */
 }
 
 .navbar {
