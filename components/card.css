@@ -35,6 +35,10 @@
   display: inline-flex;
   align-items: center;
   gap: 5px;
+  /* Weniger durchsichtig als die Karte */
+  background-color: rgba(232, 240, 234, 0.6);
+  border-radius: 4px;
+  font-size: 0.85rem;
 }
 
 .card__tag-icon {
