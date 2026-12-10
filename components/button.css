@@ -1,0 +1,14 @@
+.card__button {
+  background-color: var(--color-primary); /* var(--color-primary aus :root */
+  color: white;
+  border: none;
+  border-radius: 12px; /* wie .card */
+  padding: 12px 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.card__button:hover {
+  background-color: #23462a; /* färbt Hintergrund in dunkleres grün */
+  transform: scale(1.08);
+}
