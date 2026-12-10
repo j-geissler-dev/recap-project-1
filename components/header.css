@@ -1,17 +1,17 @@
 .header {
-  position: sticky;
-  top: 0;
-  z-index: 10;
-  min-height: 80px; /* mehr Höhe für den Bild Hintergrund */
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  position: sticky; /* Scrollt mit und bleibt dann oben stehen */
+  top: 0; /* für sticky: ab 0px Abstand nach top, haftet es dann an */
+  z-index: 10; /* Header bleibt über den anderen Elementen */
+  min-height: 80px; /* mehr Höhe für das Hintergrundbild im Header */
+  display: flex; /* aktiviert Flexbox */
+  align-items: center; /* Ausrichtung der Kinder, je nach flex-direction */
+  justify-content: center; /* Zentriert den Inhalt horizontal (links/rechts) */
   background-image:
     linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.7)),
-    url("../assets/header-background.jpg");
-  background-color: var(--color-primary);
+    url("../assets/header-background.jpg"); /* linear-gradient für transparentes Farb-Overlay nötig (min 2 Farben/Farbverlauf), RGB-Werte, 0.7 gibt Deckkraft in % (0 bis 1) */
+  background-color: var(--color-primary); /* Fallback color */
   background-size: cover;
-  background-position: center 35%;
+  background-position: center 35%; /* richtet Bild waagrecht mittig aus, und senkrecht bei 35% (schneidet oben weniger ab) */
   color: var(--color-text);
-  padding: 20px 16px;
+  padding: 20px 16px; /* Innenabstand: oben/unten 20px, links/rechts 16px */
 }
