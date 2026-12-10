@@ -9,6 +9,6 @@
 }
 
 .card__button:hover {
-  background-color: #23462a; /* färbt Hintergrund in dunkleres grün */
+  background-color: #23462a; /* färbt Hintergrund in ein dunkleres grün */
   transform: scale(1.08);
 }
