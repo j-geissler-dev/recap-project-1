@@ -1,0 +1,17 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  min-height: 80px; /* mehr Höhe für den Bild Hintergrund */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.7)),
+    url("../assets/header-background.jpg");
+  background-color: var(--color-primary);
+  background-size: cover;
+  background-position: center 35%;
+  color: var(--color-text);
+  padding: 20px 16px;
+}
