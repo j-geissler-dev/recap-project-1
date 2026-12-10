@@ -1,5 +1,5 @@
 .card {
-  position: relative; /* Ankerpunkt für das schwebende Bookmark-Icon */
+  position: relative; /* Ankerpunkt für das  Bookmark-Icon */
   width: 100%;
   background-color: #ffffff;
   background-image:
@@ -40,4 +40,13 @@
 .card__tag-icon {
   height: 1em;
   width: auto;
+}
+
+.card__bookmark {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background: white;
+  border: none;
+  cursor: pointer;
 }
