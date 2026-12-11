@@ -13,7 +13,7 @@
   display: flex; /* Flexbox */
   justify-content: center; /* zentriert .navbar horizontal */
   align-items: center; /* zentriert .navbar vertikal im Footer */
-  gap: 18px; /* Abstand zwischen den Elementen */
+  gap: 18px; /* Abstand zwischen den Elementen, ???, kann noch raus!!! */
 }
 
 .navbar__link--active .navbar__icon {
@@ -29,6 +29,6 @@
   display: flex;
   justify-content: space-around; /* teil den verfügbaren Platz gleichmäßig um jedes Icon */
   align-items: center;
-  width: 100%; /* wichtig! warum ??? */
+  width: 100%; /* dass .navbar nicht nur so breit wie Inhalt ist */
   max-width: 600px; /* hält die Icons auf großen Desktop-Bildschirmen wie dein das .main zusammen */
 }
